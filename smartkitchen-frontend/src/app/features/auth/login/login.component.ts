@@ -102,7 +102,7 @@ import { animate, style, transition, trigger, keyframes } from '@angular/animati
         <img src="photos/login.webp" alt="" />
         <div class="photo__copy">
           <span class="chip">Punto de venta para restaurantes</span>
-          <h2>Del salón a la cocina,<br />sin papelitos.</h2>
+          <h2>Del salón a la cocina,<br /><em>sin papelitos.</em></h2>
           <p>Pedidos por mesa, estaciones de cocina, barra y caja conectadas en tiempo real.</p>
         </div>
       </section>
@@ -116,10 +116,10 @@ import { animate, style, transition, trigger, keyframes } from '@angular/animati
     .panel { width: 100%; max-width: 384px; }
 
     .brand { display: flex; align-items: center; gap: .6rem; margin-bottom: 2.5rem; }
-    .brand__mark { width: 34px; height: 34px; border-radius: 10px; background: var(--primary); color: #fff; display: grid; place-items: center; font-family: var(--display); font-weight: 800; font-size: .9rem; }
-    .brand__name { font-family: var(--display); font-weight: 700; font-size: 1.3rem; letter-spacing: -.03em; }
+    .brand__mark { width: 38px; height: 38px; border-radius: 50%; background: var(--primary); color: #fff; display: grid; place-items: center; font-family: var(--display); font-style: italic; font-weight: 600; font-size: 1rem; }
+    .brand__name { font-family: var(--display); font-weight: 700; font-size: 1.3rem; letter-spacing: -.015em; }
 
-    h1 { font-size: 2.2rem; letter-spacing: -.045em; }
+    h1 { font-size: 3rem; font-weight: 500; font-style: italic; letter-spacing: -.02em; line-height: 1; }
     .lead { margin: .4rem 0 2rem; color: var(--text-secondary); }
 
     .form { display: flex; flex-direction: column; gap: 1.1rem; }
@@ -146,10 +146,10 @@ import { animate, style, transition, trigger, keyframes } from '@angular/animati
 
     .login__photo { position: relative; margin: 1rem 1rem 1rem 0; border-radius: 28px; overflow: hidden; background: var(--bg-soft-2); }
     .login__photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; animation: zoom 18s ease-out both; }
-    .login__photo::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(19,19,22,0) 38%, rgba(19,19,22,.75) 100%); }
+    .login__photo::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(29,23,20,0) 38%, rgba(29,23,20,.75) 100%); }
     .photo__copy { position: absolute; z-index: 1; left: clamp(28px, 4vw, 56px); right: clamp(28px, 4vw, 56px); bottom: clamp(28px, 4vw, 56px); color: #fff; }
-    .chip { display: inline-block; padding: 6px 14px; border-radius: 980px; background: rgba(255,255,255,.18); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); font-size: 13px; font-weight: 600; }
-    .photo__copy h2 { margin-top: 18px; color: #fff; font-size: clamp(34px, 3.6vw, 52px); line-height: 1.07; letter-spacing: -.04em; }
+    .chip { display: inline-block; padding: 6px 14px; border-radius: 980px; background: var(--primary); font-family: var(--mono); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; font-weight: 600; }
+    .photo__copy h2 { margin-top: 18px; color: #fffaf2; font-size: clamp(40px, 4.4vw, 64px); font-weight: 500; line-height: 1; letter-spacing: -.02em; em { font-style: italic; color: #ff8a6b; } }
     .photo__copy p { margin-top: 14px; max-width: 460px; font-size: 17px; line-height: 1.5; color: rgba(255,255,255,.82); }
 
     @keyframes zoom { from { transform: scale(1.08); } to { transform: scale(1); } }

@@ -65,7 +65,7 @@ interface NavSection { title: string; items: NavItem[]; }
     :host { display: contents; }
 
     .sidebar-mob-overlay {
-      position: fixed; inset: 0; background: rgba(19,19,22,.35);
+      position: fixed; inset: 0; background: rgba(29,23,20,.35);
       backdrop-filter: blur(2px); z-index: 799;
     }
 
